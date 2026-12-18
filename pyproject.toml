@@ -1,0 +1,6 @@
+[project]
+name = "ungrafted-shampoo-lab"
+version = "0.1.0"
+description = "Toy simulation of Ungrafted Shampoo (sum statistics, no grafting) as implicit protection against catastrophic forgetting"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
